@@ -23,3 +23,38 @@ python olive_moteur_absolu.py
 ```
 
 *Projet créé pour le plaisir d'explorer et de tester les limites numériques de l'informatique.*
+
+
+
+
+
+
+
+
+
+# OliveMoteur Absolu - AI, Raytracing & 3-6-9 Harmonic Shader
+
+A lightweight hardware-simulated graphic rendering engine written in **Python** using `tkinter`. 
+
+## 🚀 About the Project
+I am 14 years old, and I built this custom fragment shader from scratch without using any external calculator or AI tools. The project simulates an AI-driven hardware environment (CPU cores, RAM frequency, and VRAM) balancing thermal and processing loads while rendering a dynamic graphic scene in real-time.
+
+## 🧠 Features
+- **Real-Time Raytracing Simulation:** Computes radial pixel light attenuation and dynamically moving light sources.
+- **3-6-9 Harmonic Filter:** An artistic, math-based color matrix compression mode inspired by harmonic frequencies.
+- **Thermal Throttle Simulation:** Simulates overheating (up to 85°C) which triggers a safety "ECO Mode", reducing AI load factors and target FPS dynamically to protect the virtual core.
+- **Zero-Division & Float Immunity:** Hardened mathematical formulas utilizing floating-point tolerances to prevent NaN (Not a Number) corruption and runtime crashes.
+
+## 🛠️ Controls
+- **Arrow Up (▲):** Force thermal overheating (simulate heavy load).
+- **Arrow Down (▼):** Cryo-cool the system back to nominal temperature (37°C).
+- **Spacebar:** Toggle the 3-6-9 Harmonic visual filter on/off.
+
+## 📦 How to Run
+Simply clone the repository and execute the script using Python 3:
+```bash
+python olive_moteur_absolu.py
+```
+
+*Created for fun and exploration of numerical limits in computing.*
+
