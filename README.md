@@ -3,7 +3,7 @@
 Un moteur de rendu graphique léger avec simulation matérielle, écrit en **Python** avec la bibliothèque `tkinter`.
 
 ## 🚀 À propos du projet
-J'ai 14 ans et j'ai développé ce shader de fragments personnalisé à l'instinct, sans utiliser de calculatrice ni d'outils d'IA. Ce projet simule un environnement matériel géré par IA (cœurs CPU, fréquence RAM et VRAM) qui équilibre la température et la charge de calcul tout en affichant une scène graphique dynamique en temps réel.
+J'ai 14 ans et j'ai développé ce shader de fragments personnalisé à l'instinct, Tous les calculs et idées son crée par moi, sauf le code qui était généré pas l'ia. Ce projet simule un environnement matériel géré par IA (cœurs CPU, fréquence RAM et VRAM) qui équilibre la température et la charge de calcul tout en affichant une scène graphique dynamique en temps réel.
 
 ## 🧠 Fonctionnalités
 - **Simulation de Raytracing en temps réel :** Calcule l'atténuation radiale de la lumière des pixels et gère des sources lumineuses en mouvement dynamique.
